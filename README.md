@@ -1,4 +1,4 @@
-# Drink Classifier – Second Pipeline (CS156)
+# Drink Classifier: Second Pipeline (CS156)
 
 Classifies photos of five drinks (cappuccino, hot chocolate, iced latte, iced matcha, warm matcha)
 and compares three approaches built on MobileNetV2:
